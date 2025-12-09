@@ -1,0 +1,117 @@
+#testimonials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-bottom: 80px;
+}
+
+#testimonial_chef {
+    width: 40%;
+    height: auto;
+    object-fit: contain;
+    max-width: 450px;
+    border-radius: 50%;
+}
+
+#testimonials_content {
+    width: 50%;
+}
+
+.section-subtitle {
+    margin-bottom: 30px;
+}
+
+#feedbacks {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 30px 0 40px;
+}
+
+.feedback {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--color-card-background);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border-left: 5px solid var(--color-secondary); /* Borda de destaque */
+    transition: all .3s ease;
+}
+
+.feedback:hover {
+    background-color: #262626;
+}
+
+.feedback-avatar {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-primary);
+}
+
+.feedback-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.feedback-content .client-name {
+    font-weight: 700;
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+
+.feedback-content .rating {
+    color: var(--color-secondary);
+}
+
+.feedback-content .comment {
+    color: var(--color-text-dark);
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 1170px) {
+    #testimonials {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #testimonial_chef {
+        display: none;
+    }
+
+    #testimonials_content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .feedback {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #testimonials .section-subtitle {
+        font-size: 2rem;
+    }
+
+    .feedback {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .feedback-content {
+        align-items: flex-start;
+    }
+}

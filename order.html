@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css">
+    
+    <title>Fazer Pedido - Checkout</title>
+    <link rel="stylesheet" href="src/order.css"> 
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <a href="index.html" class="nav-link"> 
+                <i class="fa-solid fa-utensils" id="nav_logo"> Modern Food</i>
+            </a>
+
+            <ul id="nav_list">
+                <li class="nav-item">
+                    <a href="index.html#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-primary">
+                Finalizar Pedido
+            </button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            </div>
+    </header>
+
+    <main id="order_content">
+        <section id="checkout">
+            <h2 class="section-title">Finalize seu Pedido</h2>
+            <h3 class="section-subtitle">Detalhes de Entrega e Pagamento</h3>
+
+            <div class="checkout-container">
+                
+                <div id="order_summary" class="card">
+                    <h4>Resumo do Pedido</h4>
+                    
+                    <div class="order-item">
+                        <img src="fotos/licensed-image.png" alt="Salmão Grelhado">
+                        <div class="item-details">
+                            <p class="item-name">Salmão Grelhado (x1)</p>
+                            <span class="item-price">R$ 45,90</span>
+                        </div>
+                    </div>
+                    
+                    <div class="order-item">
+                        <img src="fotos/tiramisu.png" alt="Tiramisu Clássico">
+                        <div class="item-details">
+                            <p class="item-name">Tiramisu Clássico (x2)</p>
+                            <span class="item-price">R$ 36,00</span>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="totals">
+                        <p>Subtotal:</p> <span>R$ 81,90</span>
+                        <p>Entrega:</p> <span>R$ 10,00</span>
+                        <p class="total-final">Total:</p> <span class="total-final-price">R$ 91,90</span>
+                    </div>
+
+                    <button class="btn-secondary">
+                        Continuar Comprando
+                    </button>
+                </div>
+
+                <div id="order_form" class="card">
+                    <h4>Informações do Cliente</h4>
+                    <form action="#" method="POST">
+                        
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <h4>Endereço de Entrega</h4>
+                        
+                        <div class="form-group">
+                            <label for="address">Rua e Número</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="complement">Bairro / Complemento</label>
+                            <input type="text" id="complement" name="complement">
+                        </div>
+                        
+                        <h4>Forma de Pagamento</h4>
+                        <div class="form-group payment-options">
+                            <input type="radio" id="pix" name="payment" value="pix" required>
+                            <label for="pix">Pix</label>
+                            
+                            <input type="radio" id="card" name="payment" value="card">
+                            <label for="card">Cartão na Entrega</label>
+
+                            <input type="radio" id="cash" name="payment" value="cash">
+                            <label for="cash">Dinheiro na Entrega</label>
+                        </div>
+
+                        <button type="submit" class="btn-primary form-submit">
+                            Confirmar e Enviar Pedido (R$ 91,90)
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2025 Emmanuel Lara Nascimento Camillo Alves. Todos os direitos reservados.
+            </span>
+            </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>

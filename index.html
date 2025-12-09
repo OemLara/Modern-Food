@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==="/" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Modern Food Landing Page</title>
+</head>
+<body>
+    <header>
+            <div id="top_alert">
+            <p>
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <strong>AVISO:</strong> Este site é FICTÍCIO e foi criado apenas para fins de estudo e demonstração.
+            </p>
+        </div>
+        <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-burger" id="nav_logo"> Modern Food</i>
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <a href="order.html" class="btn-primary">
+                Fazer Pedido
+            </a>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">
+                        Início
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">
+                        Cardápio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">
+                        Avaliações
+                    </a>
+                </li>
+            </ul>
+
+            <a href="order.html" class="btn-primary">
+                Fazer Pedido
+            </a>
+
+            <div class="social-media-buttons">
+                <a href="https://wa.me/5551998765432" target="_blank" aria-label="WhatsApp"> 
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="https://www.instagram.com/seuusuario" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/suapagina" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="background-shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    O Sabor da <span class="primary-color">Inovação</span>
+                </h1>
+
+                <h2 class="subtitle">
+                    Comida Moderna e Deliciosa.
+                </h2>
+                
+                <p class="description">
+                    Descubra pratos incríveis preparados com ingredientes frescos e técnicas culinárias inovadoras.
+
+                <div id="cta_buttons">
+                    <a href="order.html" class="btn-primary">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        Fazer Pedido
+                    </a>
+
+                    <a href="tel:+21965257278" id="phone_button">
+                        <i class="fa-solid fa-phone"></i>
+                        (21) 96525-7278
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="fotos/macarrao.png" alt="Prato principal com bife e vegetais">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">
+                Nosso Cardápio
+            </h2>
+
+            <h3 class="section-subtitle">
+                Os pratos mais amados pelos nossos clientes
+            </h3>
+
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-badge">
+                        <i class="fa-solid fa-fire"></i>
+                        Popular
+                    </div>
+
+                    <img src="fotos/licensed-image.png" alt="Prato 1" class="dish-image">
+
+                    <h4 class="dish-title">Salmão Grelhado</h4>
+
+                    <span class="dish-description">
+                        Salmão fresco com crosta de gergelim e purê de batata doce.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(4.5)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$ 45,90</h4>
+                        <a href="order.html" class="btn-default">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                             Pedir
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-badge">
+                        <i class="fa-solid fa-fire"></i>
+                        Novo
+                    </div>
+                    
+                    <img src="fotos/carbonara.png" alt="Prato 2" class="dish-image">
+
+                    <h4 class="dish-title">Carbonara Clássico</h4>
+
+                    <span class="dish-description">
+                        O tradicional prato italiano com o toque Modern Food.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(4.9)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$ 38,50</h4>
+                        <a href="order.html" class="btn-default">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Pedir
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-badge">
+                        <i class="fa-solid fa-fire"></i>
+                        Popular
+                    </div>
+                    
+                    <img src="fotos/hamburger.png" alt="Prato 3" class="dish-image">
+
+                    <h4 class="dish-title">Hamburger</h4>
+
+                    <span class="dish-description">
+                        Hambúrguer artesanal com queijo cheddar, bacon crocante e molho especial.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(5.0)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$ 32,90</h4>
+                        <a href="order.html" class="btn-default">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Pedir
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-badge">
+                        <i class="fa-solid fa-fire"></i>
+                        Doce
+                    </div>
+                    
+                    <img src="fotos/tiramisu.png" alt="Prato 4" class="dish-image">
+
+                    <h4 class="dish-title">Tiramisu Clássico</h4>
+
+                    <span class="dish-description">
+                        O tradicional prato italiano com o toque Modern Food.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(5.0)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$ 18,00</h4>
+                        <a href="order.html" class="btn-default">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Pedir
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <img src="fotos/chef.png" alt="Chef de cozinha sorrindo" id="testimonial_chef">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                    Opiniões dos Clientes
+                </h2>
+                
+                <h3 class="section-subtitle">
+                    A satisfação está no nosso DNA
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="fotos/joão silva.jpg" alt="Avatar do cliente" class="feedback-avatar">
+
+                        <div class="feedback-content">
+                            <h4 class="client-name">Fulana de Tal</h4>
+                            <p class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </p>
+                            <p class="comment">
+                                "Melhor Carbonara que já comi! O site é fácil de usar e o serviço de atendimento é excelente."
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="fotos/maria souza.png" alt="Avatar do cliente" class="feedback-avatar">
+
+                        <div class="feedback-content">
+                            <h4 class="client-name">Ciclano da Silva</h4>
+                            <p class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </p>
+                            <p class="comment">
+                                "O Salmão Grelhado é impecável! Ingredientes de primeira qualidade e entrega super rápida."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-primary">
+                    Ver mais avaliações
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2025 Emmanuel Lara Nascimento Camillo Alves. Todos os direitos reservados.
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="https://wa.me/5551998765432" target="_blank" aria-label="WhatsApp"> 
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="https://www.instagram.com/seuusuario" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/suapagina" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>

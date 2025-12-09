@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700;1,900&display=swap');
+@import url('header.css');
+@import url('home.css');
+@import url('menu.css');
+@import url('testimonials.css');
+@import url('footer.css');
+
+/* --- Estilização da Barra de Aviso Fictício --- */
+#top_alert {
+    background-color: var(--color-secondary); /* Laranja/Vermelho para destaque */
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    
+    /* Garante que fique no topo e cubra toda a largura */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Z-index alto para ficar acima de tudo (incluindo o header) */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+#top_alert p {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Ajusta o Header para não ficar escondido atrás do alerta */
+header {
+    /* O valor de 40px é um exemplo. Ajuste-o para a altura exata da sua barra de aviso! */
+    margin-top: 5px; 
+    /* Garante que o header (que é sticky) não fique em cima do alerta */
+    top: 0px;
+}
+
+/* Ajusta o Menu Mobile para abrir abaixo da barra de aviso */
+#mobile_menu {
+    top: calc(100% + 36px) !important;
+}
+
+/* Ajusta a primeira seção (Home) para que o conteúdo não fique escondido */
+#home {
+    /* Adiciona padding extra no topo para compensar o alerta e o header fixo */
+    padding-top: calc(36px + 80px); /* 36px do alerta + 80px do padding normal */
+}
+
+:root {
+    /* Novo Tema: Dark/Modern */
+    --color-primary: #1e90ff; /* Azul Elétrico - Destaque Principal */
+    --color-secondary: #ff4500; /* Laranja/Vermelho - Ação/Atenção */
+    --color-background: #121212; /* Fundo Escuro Principal */
+    --color-card-background: #1f1f1f; /* Fundo dos cards */
+
+    --color-text-light: #f0f0f0; /* Texto Principal Claro */
+    --color-text-dark: #b0b0b0; /* Texto Secundário Claro */
+    --color-hover: #007bff; /* Azul de Hover */
+}
+
+* {
+    font-family: 'Montserrat', sans-serif; /* Nova fonte */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text-light); /* Cor de texto padrão clara */
+}
+
+section {
+    padding: 80px 8%; /* Padding mais generoso */
+    min-height: 100vh;
+}
+
+/* Botão principal (Azul) */
+.btn-primary {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.4);
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(30, 144, 255, 0.6);
+}
+
+/* Botão secundário (Laranja/Vermelho) */
+.btn-secondary {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #e94500;
+    transform: scale(1.05);
+}
+
+.social-media-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.social-media-buttons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-card-background);
+    font-size: 1.2rem;
+    border-radius: 50%; /* Circular */
+    text-decoration: none;
+    color: var(--color-text-light);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    transition: all .3s ease;
+}
+
+.social-media-buttons a:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(30, 144, 255, 0.5);
+}
+
+.section-title {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-subtitle {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: var(--color-text-light);
+}

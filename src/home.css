@@ -1,0 +1,148 @@
+/* Keyframes para animação do background-shape */
+@keyframes morph {
+    0%, 100% {
+        border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%;
+    }
+    30% {
+        border-radius: 60% 40% 30% 70% / 60% 70% 30% 40%;
+    }
+    60% {
+        border-radius: 70% 30% 60% 40% / 40% 60% 40% 60%;
+    }
+}
+
+#home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: calc(100vh - 80px); /* Ajustado para o novo padding do header */
+    position: relative;
+    overflow: hidden; /* Garante que o shape fique dentro */
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Background Shape Animado */
+.background-shape {
+    background-color: #1a1a1a;
+    width: 60%;
+    height: 120%;
+    position: absolute;
+    top: -10%;
+    right: 0;
+    z-index: 1;
+    animation: morph 10s ease-in-out infinite alternate; /* Aplica a animação */
+}
+
+#cta {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    z-index: 2; /* Fica acima do shape */
+}
+
+#cta .title {
+    font-size: 4.5rem;
+    color: var(--color-text-light);
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+#cta .title span {
+    color: var(--color-secondary);
+}
+
+#cta .description {
+    font-size: 1.3rem;
+    color: var(--color-text-dark);
+}
+
+#cta_buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+/* Estilo do botão de telefone */
+#phone_button {
+    text-decoration: none;
+    color: var(--color-primary);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: var(--color-card-background);
+    padding: 10px 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: all .3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+#phone_button:hover {
+    color: var(--color-secondary);
+    box-shadow: 0 4px 15px rgba(255, 69, 0, 0.3);
+}
+
+#phone_button i {
+    color: var(--color-secondary);
+    font-size: 1.2rem;
+}
+
+#banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    z-index: 2;
+}
+
+#banner img {
+    height: auto;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10%;
+    /* Adiciona uma leve sombra para profundidade */
+    filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.7)); 
+}
+
+/* Media Queries */
+@media screen and (max-width: 1170px) {
+    #home {
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #banner,
+    #home .background-shape {
+        display: none;
+    }
+
+    #cta {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    #cta .title {
+        font-size: 3rem;
+    }
+
+    #cta .description {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #cta_buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #cta_buttons a {
+        width: 100%;
+        justify-content: center;
+    }
+}

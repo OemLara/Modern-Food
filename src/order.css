@@ -1,0 +1,172 @@
+#checkout {
+    /* Ajuste o padding, pois é a única seção */
+    padding: 100px 8%; 
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-background);
+}
+
+/* Títulos */
+#checkout .section-title {
+    color: var(--color-primary);
+    margin-bottom: 5px;
+}
+
+#checkout .section-subtitle {
+    color: var(--color-text-light);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Layout Principal */
+.checkout-container {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: var(--color-card-background);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    flex: 1;
+}
+
+#order_form {
+    flex: 1.5; /* Faz o formulário ser um pouco maior que o resumo */
+}
+
+#order_summary h4, #order_form h4 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #2c2c2c;
+    padding-bottom: 10px;
+}
+
+/* Estilização do Formulário */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--color-text-light);
+}
+
+.form-group input[type="text"], 
+.form-group input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background-color: #1a1a1a;
+    color: var(--color-text-light);
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Opções de pagamento */
+.payment-options {
+    display: flex;
+    flex-wrap: wrap; /* Garante que quebre a linha se a tela for pequena */
+    gap: 20px;
+    align-items: center;
+}
+
+.payment-options label {
+    display: inline;
+    font-weight: 400;
+    color: var(--color-text-dark);
+}
+
+/* Botão de envio grande */
+.form-submit {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    margin-top: 30px;
+}
+
+/* Estilização do Resumo */
+.order-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #2c2c2c;
+    align-items: center;
+}
+
+.order-item:last-of-type {
+    border-bottom: none;
+}
+
+.order-item img {
+    width: 60px;
+    height: 60px;
+    min-width: 60px; /* Garante que a imagem não encolha */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item-details {
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-name {
+    font-weight: 600;
+    color: var(--color-text-light);
+}
+
+.item-price {
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+.totals {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    margin-top: 20px;
+    color: var(--color-text-dark);
+}
+
+.total-final {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-primary) !important;
+}
+
+.total-final-price {
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: var(--color-secondary);
+}
+
+#order_summary .btn-secondary {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+/* Media Queries para responsividade */
+@media screen and (max-width: 992px) {
+    .checkout-container {
+        flex-direction: column;
+    }
+
+    #order_form {
+        flex: 1; /* Remove o peso extra */
+    }
+}

@@ -1,0 +1,105 @@
+header {
+    width: 100%;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    background-color: var(--color-background);
+    z-index: 100;
+    transition: box-shadow .3s ease, background-color .3s ease;
+}
+
+/* Estilo do header quando está fixo no topo e sofre scroll */
+header.scrolled {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    background-color: #1a1a1a; /* Fundo ligeiramente mais claro ao rolar */
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav_logo {
+    font-size: 1.8rem;
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: var(--color-text-dark);
+    font-weight: 600;
+    transition: color .3s ease, border-bottom .3s ease;
+    padding-bottom: 5px; /* Para a borda */
+}
+
+.nav-item a:hover {
+    color: var(--color-primary);
+}
+
+.nav-item.active a {
+    color: var(--color-primary);
+    border-bottom: 3px solid var(--color-secondary); /* Borda de destaque */
+}
+
+#mobile_btn {
+    display: none;
+    border: none;
+    background-color: transparent;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--color-text-light);
+}
+
+#mobile_menu {
+    display: none;
+    background-color: #1a1a1a;
+    padding: 20px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+#mobile_menu.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#mobile_nav_list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style: none;
+    margin: 15px 0;
+}
+
+#mobile_nav_list .nav-item {
+    text-align: center;
+}
+
+#mobile_nav_list .nav-item a {
+    font-size: 1.1rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 1170px) {
+    #nav_list,
+    #navbar .btn-primary {
+        display: none;
+    }
+
+    #mobile_btn {
+        display: block;
+    }
+}

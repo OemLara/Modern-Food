@@ -1,0 +1,126 @@
+#menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 80px;
+}
+
+#dishes {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 12px;
+    gap: 15px;
+    width: 25%;
+    padding: 25px;
+    background-color: var(--color-card-background);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    transition: all .3s ease; /* Transição para o hover */
+}
+
+/* Efeito de elevação ao passar o mouse */
+.dish:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.dish-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    padding: 8px 15px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 0 12px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dish-image {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    border-radius: 50%;
+    transition: transform .5s ease;
+}
+
+.dish:hover .dish-image {
+    transform: scale(1.05);
+}
+
+.dish-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.dish-description {
+    color: var(--color-text-dark);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.dish-rate i {
+    color: var(--color-secondary);
+}
+
+.dish-rate span {
+    color: var(--color-text-dark);
+    font-size: 0.9rem;
+}
+
+.dish-price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 5px;
+}
+
+.dish-price h4 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--color-text-light);
+}
+
+/* Media Queries */
+@media screen and (max-width: 1170px) {
+    #dishes {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .dish {
+        width: calc(50% - 10px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .dish {
+        width: 80%;
+    }
+
+    #menu .section-subtitle {
+        text-align: center;
+        font-size: 2.5rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .dish {
+        width: 100%;
+    }
+}
